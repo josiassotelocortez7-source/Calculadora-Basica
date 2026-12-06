@@ -1,0 +1,84 @@
+
+body {
+    font-family: Arial, sans-serif;
+
+    background-image: url("https://www.shutterstock.com/image-photo/futuristic-digital-brain-made-glowing-600nw-2698292971.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+.calculadora {
+    background: rgb(7, 7, 7);
+    padding: 30px;
+    width: min(760px, calc(100% - 32px));
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgb(255, 1, 1);
+}
+
+h2 {
+    text-align: center;
+    font-size: clamp(30px, 6vw, 64px);
+    margin: 0 0 20px;
+}
+
+#pantalla {
+    width: 100%;
+    box-sizing: border-box;
+    height: clamp(75px, 11vw, 135px);
+    font-size: clamp(30px, 5vw, 65px);
+    text-align: right;
+    margin-bottom: 25px;
+    padding: 10px 20px;
+    background: #ffffff;
+    border: 2px solid rgb(255, 0, 0);
+    border-radius: 10px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: clamp(65px, 9vw, 118px);
+    font-size: clamp(25px, 4vw, 55px);
+    border: 2px solid #ff0000;
+    border-radius: 3px;
+    background: #e6eaf0;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e6493e;
+}
+
+.cero {
+    grid-column: span 2;
+}
+
+.igual {
+    grid-column: 4;
+    grid-row: 4 / 6;
+    height: auto;
+    background: #00fff2;
+    color: white;
+    border: none;
+}
+
+p {
+    text-align: center;
+    font-size: clamp(18px, 3vw, 28px);
+    margin-bottom: 0;
+}
